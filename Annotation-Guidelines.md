@@ -66,5 +66,51 @@ When you have two equally good options:
 - when in doubt, try to have annotations that imply a single waay of cutting up the review.  E.g. if one response sentence refers to sentences ABCD and the next response sentence refers to BCD but maybe refers to A, then default to the "ABCD" reading if it's at all plausible. 
 
 # Response labels
+Consider the chart of possible labels:
+
+
+### Coarse-grained distinctions
+
+While you eventually want to focus on the particular specific categories like "Promised by CR", we can first consider the main five-way distinction between "Answer", "non-compliance", "Change", "Structuring", "Politeness" and "Error". 
+
+- Use "Answer" when a reviewer has a question or suggestion and that is directly addressed
+- Use "Non-compliance" for situations where a criticism, suggestion or complaint from a reviewer is not acknowledged as a problem, or where the original author is explaining why they can't address the issue
+- Use "Change" when simply promising changes to the paper
+- Use "Structuring" when not engaging with the content of the paper, but just signposting or quoting
+- Use "Politeness" for general interactional bits like thanking the reviewer. 
+
+### Answers -- Direct vs Elaborate vs Follow-up Question
+
+* TODO: Tim: I'm not sure what is actually intended by "Elaborate" and "Follow-up question"
+
+### Non-compliance types
+
+- Use ``premise wrong'' when the author disagrees about factual elements within the review segment; this can range from clarifying something like an equation detail, to pushing back on a particular generalization (e.g. because we are doing X, it actually is novel)
+- Use ``can't fix'' when the author does NOT explicitly disagree about a particular criticism or complaint, but explains why it is either not relevant to the current work, not something in the scope of the paper, or otherwise something that they can't address.  
+- Use ``already answered'' when asserting that a proposed issue with the paper is already addressed in the text.  
+
+### Change types
+
+- Already completed: Use this when authors suggest that they have already made changes, particularly when they recommmend that people check out their changes
+- Promised by CR: CR means "Camera ready" -- this means any time they promise changes in a way that implies that this particular paper will contain changes after it is published.
+- Promised, no time frame: Anything that might be interpreted as maybe only planning to explore something in a later paper. 
+
+### Structuring types
+
+- Quote: Use "quote" if the current sentence is a verbatim quote from the text.  TODO: make "quote" top-level type (alongside "no context" etc.) and maybe  tell people to note annotate quotes in text, if we think that might speed things up (OR preaannotate quotes?)
+- Subheading: Use this if the entire role of the current sentence is to clarify the part of the review that later mentions will be referring to, e.g. for sentences like "I want to first address the questions about our data."
+- Summary: use this when the rebuttal is summarizing other parts of the rebuttal  TODO: Tim: I've suggested changes to this part of the inventory,
+
+### Politeness types:
+- Thanking: anything in the general category of thanking the reviewers
+- Acknowledgement: TODO: I have no idea what we intend with this (proposal: merge all politenss into a single "interactional" label and merge with structuring labels?)
+
+### Errors
+- Please feel free to mark things as errors when you don't feel like any other label applies!  This is especially true for the first few weeks of annotation. We are evolving our training and our guidelines, so assume that if you're confused, others are confused. 
+
+# Finishing a Document
+
+If you get to the end of a particular document (the final sentence) and feel that you are done, go to the top right and click on "VALIDATE", and then if it says you are ok, then click "SUBMIT". Then you're done!  
+
 
 
