@@ -65,48 +65,85 @@ When you have two equally good options:
 - when in doubt, keep sentences whole.
 - when in doubt, try to have annotations that imply a single waay of cutting up the review.  E.g. if one response sentence refers to sentences ABCD and the next response sentence refers to BCD but maybe refers to A, then default to the "ABCD" reading if it's at all plausible. 
 
-# Response labels
-Consider the chart of possible labels:
+# Coarse discourse labels
+
+We will apply discourse labels to statements in the reviews as well as in the rebuttals. In all our annotations, we will assume that the reviewer and authors have a certain agenda they are hoping to accomplish.
+
+**Reviewer**: Convince the area chair that their evaluation of the paper is correct
+**Author**: Convince the reviewer that their criticisms of the paper are either incorrect or addressable (preferably, addressed)
+
+This image shows an overview of the possible discourse labels:
+
+![](https://raw.githubusercontent.com/nnkennard/iclr-discourse-annotator/main/assets/overview_diagram.png)
+
+The 'argumentative' labels directly accomplish the authors or reviewer's agendas, while the 'non-argumentative' labels support the accomplishment of this agenda.
+
+Each of the categories shown above can be further differentiated into more fine-grained subcategories. These will be described later in the document.
+
+## Review statement categories
+
+### Argumentative statements
+These are sentences that carry out the reviewer’s core argumentative agenda.
+* **Evaluation**: Report the reviewer’s judgment (positive or negative) of various aspects of the paper
+* **Question**: Ask the authors a question. The expected action in response is that the authors write the answer to this question as text in the rebuttal.
+* **Request**: Ask the authors (directly or indirectly) to change the work in some way e.g. suggesting a course of action
+* **Fact**: A fact is generally incontrovertible, usually stating something that (according to the reviewer) is a mathematical fact, commonly held knowledge, or a factual statement about the paper. 
+
+### Non-argumentative review sentences
+These are sentences that only support the reviewer’s argumentative agenda
+* **Social**
+* **Structuring**
+
+## Rebuttal statement categories
+
+Authors also may respond argumentatively or non-argumentatively. The non-argumentative functions are similar -- social and structuring.
+
+### Argumentative statements
+For argumentative functions, authors tend to either accept or reject the Evaluations, Questions, Requests, and Facts presented by the reviewer.
+* **Evaluation**:
+  * _Accept_: Accept praise, or concede criticism
+  * _Reject_: Mitigate praise, or disagree with basis of criticsm
+* **Question**:
+  * _Accept_: Answer the question.
+  * _Reject_: Refute the validity of the question.
+* **Request**: 
+  * _Accept_: The authors will do this
+  * _Reject_: The authors will not do this
+* **Fact**:
+  * _Accept_: this rarely occurs as it is not necessary to accept a fact explicitly
+  * _Reject_: contradict the reviewer’s assertion of fact
+
+# Fine discourse labels
+
+## Argumentative review statements
+
+| Evaluation | Motivation/Impact                                    | Does the paper address an important problem? Are other people(practitioners or researchers) likely to use these ideas or build on them?                                                |
+|------------|------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|            | Originality                                          | Are there new research topic, technique, methodology, or insight?                                                                                                                      |
+|            | Soundness/Correctness                                | Is the proposed approach sound?  Are the claims in the paper convincingly supported?                                                                                                   |
+|            | Substance                                            | Does the paper contains substantial experiments to demonstrate the effective-ness of proposed methods? Are there detailed result analysis? Does it contain meaningfulablation studies? |
+|            | Replicability                                        | Is it easy to reproduce the results and verify the correctness of the results?Is the supporting dataset and/or software provided?                                                      |
+|            | Meaningful Comparison                                | Are the comparisons to prior work sufficient given the spaceconstraints? Are the comparisons fair?                                                                                     |
+|            | Clarity                                              | For a reasonably well-prepared reader, is it clear what was done and why? Isthe paper well-written and well-structured?                                                                |
+| Question   | Short answer question                                |                                                                                                                                                                                        |
+|            | Detailed answer question                             |                                                                                                                                                                                        |
+| Request    | Request to fix typo                                  |                                                                                                                                                                                        |
+|            | Request to add citation                              |                                                                                                                                                                                        |
+|            | Request for clarification                            |                                                                                                                                                                                        |
+|            | Request for explanation                              |                                                                                                                                                                                        |
+|            | Request for additional results, tables, or figures   |                                                                                                                                                                                        |
+|            | Request for additional experiments to be carried out |                                                                                                                                                                                        |
+| Fact       |                                                      |                                                                                                                                                                                        |
+
+## Non-argumentative review statements
 
 
-### Coarse-grained distinctions
+## Argumentative rebuttal statements
 
-While you eventually want to focus on the particular specific categories like "Promised by CR", we can first consider the main five-way distinction between "Answer", "non-compliance", "Change", "Structuring", "Politeness" and "Error". 
+## Non-argumentative rebuttal statements
 
-- Use "Answer" when a reviewer has a question or suggestion and that is directly addressed
-- Use "Non-compliance" for situations where a criticism, suggestion or complaint from a reviewer is not acknowledged as a problem, or where the original author is explaining why they can't address the issue
-- Use "Change" when simply promising changes to the paper
-- Use "Structuring" when not engaging with the content of the paper, but just signposting or quoting
-- Use "Politeness" for general interactional bits like thanking the reviewer. 
-
-### Answers -- Direct vs Elaborate vs Follow-up Question
-
-* TODO: Tim: I'm not sure what is actually intended by "Elaborate" and "Follow-up question"
-
-### Non-compliance types
-
-- Use ``premise wrong'' when the author disagrees about factual elements within the review segment; this can range from clarifying something like an equation detail, to pushing back on a particular generalization (e.g. because we are doing X, it actually is novel)
-- Use ``can't fix'' when the author does NOT explicitly disagree about a particular criticism or complaint, but explains why it is either not relevant to the current work, not something in the scope of the paper, or otherwise something that they can't address.  
-- Use ``already answered'' when asserting that a proposed issue with the paper is already addressed in the text.  
-
-### Change types
-
-- Already completed: Use this when authors suggest that they have already made changes, particularly when they recommmend that people check out their changes
-- Promised by CR: CR means "Camera ready" -- this means any time they promise changes in a way that implies that this particular paper will contain changes after it is published.
-- Promised, no time frame: Anything that might be interpreted as maybe only planning to explore something in a later paper. 
-
-### Structuring types
-
-- Quote: Use "quote" if the current sentence is a verbatim quote from the text.  TODO: make "quote" top-level type (alongside "no context" etc.) and maybe  tell people to note annotate quotes in text, if we think that might speed things up (OR preaannotate quotes?)
-- Subheading: Use this if the entire role of the current sentence is to clarify the part of the review that later mentions will be referring to, e.g. for sentences like "I want to first address the questions about our data."
-- Summary: use this when the rebuttal is summarizing other parts of the rebuttal  TODO: Tim: I've suggested changes to this part of the inventory,
-
-### Politeness types:
-- Thanking: anything in the general category of thanking the reviewers
-- Acknowledgement: TODO: I have no idea what we intend with this (proposal: merge all politenss into a single "interactional" label and merge with structuring labels?)
-
-### Errors
-- Please feel free to mark things as errors when you don't feel like any other label applies!  This is especially true for the first few weeks of annotation. We are evolving our training and our guidelines, so assume that if you're confused, others are confused. 
+* Social
+* Structuring
 
 # Finishing a Document
 
