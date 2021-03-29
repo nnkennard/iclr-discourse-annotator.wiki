@@ -94,6 +94,7 @@ These are sentences that only support the reviewer’s argumentative agenda
 * **Social**
 * **Structuring**
 
+
 ## Rebuttal statement categories
 
 Authors also may respond argumentatively or non-argumentatively. The non-argumentative functions are similar -- social and structuring.
@@ -137,13 +138,35 @@ For argumentative functions, authors tend to either accept or reject the Evaluat
 
 ## Non-argumentative review statements
 
+* **Social**
+  * Politeness
+  * Other?
+* **Structuring**
+  * Summary
+  * Heading
+  * Quote
+  * Reference
 
 ## Argumentative rebuttal statements
 
-## Non-argumentative rebuttal statements
+| Evaluation | Accept | Accept praise                         |
+|------------|--------|---------------------------------------|
+|            | Accept | Concede criticism                     |
+|            | Reject | Mitigate praise                       |
+|            | Reject | Disagree with basis of criticism      |
+| Question   | Accept | Direct answer                         |
+|            | Accept | Detailed answer                       |
+|            | Reject | Refute the validity of the question   |
+| Request    | Accept | Already done (since submission)       |
+|            | Accept | Promised by camera-ready deadline     |
+|            | Accept | Accepted but left to future work      |
+|            | Reject | Already done (in original submission) |
+|            | Reject | Not feasible                          |
+|            | Reject | Request is not valid                  |
+| Fact       | Accept | n/a                                   |
+|            | Reject | Contradict fact perceived by reviewer |
 
-* Social
-* Structuring
+## Non-argumentative rebuttal statements
 
 # Finishing a Document
 
