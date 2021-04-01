@@ -3,7 +3,7 @@
 
 We want to take a review and a response to that review, and to mark alignments between them, and characterize these aligned bit to express what's happening in a text.  To put this in very simplistic terms, imagine this in terms of non-scientific email exchange between two people:
 
-Person A: Are you coming to the party? If so, can you bring napkins? And could you a salad?  We really didn't prepare any vegetables.
+Person A: Are you coming to the party? If so, can you bring napkins? And could you make a salad?  We really didn't prepare any vegetables.
 
 Person B: Yes!  Napkins are already packed.  But I can't help with the salad, as we already made a pie. 
 
@@ -13,11 +13,16 @@ You could imagine turning that conversation into the individual questions and po
 |---|---|---|
 | Are you coming to the party? |  Yes!   | Agreement | 
 | If so, can you bring napkins? | Napkins are already packed.  | Request is already complete | 
-And could you a salad?  We really didn't prepare any vegetables. |   But I can't help with the salad, we already made a pie. | This is a request we can't satisfy |  
+And could make you a salad?  We really didn't prepare any vegetables. |   But I can't help with the salad, we already made a pie. | This is a request we can't satisfy |  
+
+TODO: Neha write review annotation stuff
 
 We are doing something like this but for reviews and rebuttals.   In order to make it simple, at each step during annotation, you will be given a particular reply sentence (e.g. "napkins are already packed") and just link it to what it's responding to in the original text, by highlighting sentences (e.g. highlighting ``If so, can you bring napkins?''). But keep this kind of goal -- of having these simple coherent representations of the interaction -- in mind during annotation. 
 
 # Tutorial and Introduction I -- Linking Responses to Reviews
+
+TODO: update for new interface
+
 You should have the link to the annotation tool, and under your name should be a document for use during training.  Click on it. 
 
 ### Getting oriented
@@ -28,7 +33,7 @@ The interface shows you the review (the left column), a single sentence from the
 
 For the tutorial, start by focusing on linking to sentences in the review (we will get to the rainbow of label types in a bit).  For each sentence, you will either (a) link to a sentence in the review,  which means that on the right hand column the button "Aligned sentences have been highlighted" will be selected, or (b) select one of three reasons why nothing can be marked in the rebuttal.
 
-In our example document, we start with a sentence thanking the reviewers.  This doesn't refer to a single sentence, but to the whole context.  Select "Global Context" in the radio button to the right, and don't do aanything with the review.  (You will still label a type, "Thanking", as well; we will discuss that below).  Then click "confirm and validate alignment" (and if need be, press the right arrow key).  That's it!  You've done the first sentence. 
+In our example document, we start with a sentence thanking the reviewers.  This doesn't refer to a single sentence, but to the whole context.  Select "Global Context" in the radio button to the right, and don't do anything with the review.  (You will still label a type, "Thanking", as well; we will discuss that below).  Then click "confirm and validate alignment" (and if need be, press the right arrow key).  That's it!  You've done the first sentence. 
 
 [Add screencap 1]
 
@@ -37,13 +42,13 @@ In our example document, we start with a sentence thanking the reviewers.  This 
 As a general rule, when deciding which flavor of "unlinked" responses:
 * **Global context** is used for assertions about the entire review -- thanking the authors, making a catch-all promise about fixing their suggestions, etc.  
 * **Context in Rebuttal** is used when a part of the rebuttal is adding auxilliary information to another part of the rebuttal, but **cannot** be viewed as part of a reply.  This can range from internal signposting ("here are our answers to the questions:") to citations that support their points.
-* **No context** is for things that neither engaage with the review nor are referring to other parts of the text.  **TODO: ** (Tim: I have no good examples of prototypical uses of NO CONTEXT, but feel free to use it when it applies).
+* **No context** is for things that neither engage with the review nor are referring to other parts of the text. This is rare, but is mostly seen when authors write a combined response and paste it to all the reviewers, resulting in some parts being irrelevant to each review.
 
 ### Linking each sentence to a review (2/N) -- Linking to big chunks
 
 Going to the next sentence, you actually have a real sentence in the rebuttal!  It says ``Section 3: Knowlege of logging distribution''; look through the review for where you think it's being discussed.  
 
-In this case, the response sentence is very vague, and so one might say that it applies to the whole paragraph starting with ``Secton 3''.  To select it, click on each sentence-level chunk within that paragraph.    It should look like this: 
+In this case, the response sentence is very vague, and so one might say that it applies to the whole paragraph starting with ``Section 3''.  To select it, click on each sentence-level chunk within that paragraph.    It should look like this: 
 [Add screencap 2]
 
 This will be labeled with XXXX in the label inventory on the bottom right (we will discuss that more below), and you again click on "validate" and move to the next sentence! 
@@ -63,7 +68,7 @@ b) TODO add more criteria here!
 When you have two equally good options:
 - when in doubt, if it's viable to have clean alignments (where everything in a part of the review aligns to one and only one part of the rebuttal) then go for it.  
 - when in doubt, keep sentences whole.
-- when in doubt, try to have annotations that imply a single waay of cutting up the review.  E.g. if one response sentence refers to sentences ABCD and the next response sentence refers to BCD but maybe refers to A, then default to the "ABCD" reading if it's at all plausible. 
+- when in doubt, try to have annotations that imply a single way of cutting up the review.  E.g. if one response sentence refers to sentences ABCD and the next response sentence refers to BCD but maybe refers to A, then default to the "ABCD" reading if it's at all plausible. 
 
 # Coarse discourse labels
 
